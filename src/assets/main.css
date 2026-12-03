@@ -1,0 +1,22 @@
+:root{
+    --background: #12141C;
+    --doors: #1C2030;
+/* Deep card	#151826	End of the door gradient */
+    --border: #2A2F45;
+    --text: #F2F2F5;
+    --secondary-text: #9AA0B8;
+    --button-color: #C23333;
+/* Pine green	#23805A	Selected muscle chips
+Mint	#3FBF8A	Green text and hover borders */
+    --border-hover: #F5C542;
+}
+
+body {
+  margin: 0;
+  background-color: var(--background);
+  color: var(--text);
+}
+
+#app {
+  min-height: 100vh;
+}
