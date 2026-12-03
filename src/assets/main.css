@@ -6,8 +6,8 @@
     --text: #F2F2F5;
     --secondary-text: #9AA0B8;
     --button-color: #C23333;
-/* Pine green	#23805A	Selected muscle chips
-Mint	#3FBF8A	Green text and hover borders */
+    --mint: #23805A	
+    --mint-hover: #3FBF8A;
     --border-hover: #F5C542;
 }
 

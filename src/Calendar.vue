@@ -247,6 +247,8 @@ function closePanel() {
   text-transform: capitalize; /* shows "Chest" while the value stays "chest" for the api*/
 }
 
+
+
 .workout-des h3 {
   text-transform: capitalize;
 }
@@ -277,4 +279,45 @@ function closePanel() {
   outline: 2px solid var(--border-hover);
   outline-offset:2px;
 }
+
+  input[type="checkbox"] {
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border: 2px solid #3A4060;
+    border-radius: 6px;
+    
+    background: transparent;
+    display: inline-grid;
+    place-content: center;
+    vertical-align: middle;
+    margin-right: 8px;
+    cursor: pointer;
+    transition: 0.15s ease;
+    
+  }
+
+  input[type="checkbox"]::before {
+    content: "";
+    width: 12px;
+    height: 12px;
+    background: #fff;
+    clip-path: polygon(14% 44%, 0 65%, 50% 100%, 100% 16%, 80% 0%, 43% 62%);  /* tick shape */
+    transform: scale(0);
+    transition: 0.15s ease;
+  }
+
+  input[type="checkbox"]:checked {
+    background: #23805A;
+    border-color: #23805A;
+  }
+
+  input[type="checkbox"]:checked::before {
+    transform: scale(1);
+  }
+
+  input[type="checkbox"]:focus-visible {
+    outline: 2px solid #F5C542;
+    outline-offset: 2px;
+  }
 </style>
